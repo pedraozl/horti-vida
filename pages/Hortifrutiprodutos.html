@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/styles/Hortifrutiprodutos.css">
+
+    <script src="/js/produtos.js" defer></script>
+
+    <title>Hortifruti</title>
+</head>
+<body>
+    
+    <header>
+        <div class="interface">
+            <div class="logo">
+                <a href="#">
+                    <img src="/img/logo.png" alt="Logo">
+                </a>
+            </div>
+
+            <nav class="menu-desktop">
+                <ul>
+                    <li><a href="/index.html">Início</a></li>
+                    <li><a href="Hortifrutiprodutos.html">Produtos</a></li>
+                    <li><a href="HortifrutiSobre.html">Sobre</a></li>              
+                </ul>
+            </nav>
+    </header>
+    <h2 class="Fruta">Frutas</h2>
+    <section id="fruta" class="item-container">
+        <div class="item-component" id="morango">
+            <img src="/img/morango (1).jpg"
+                class="item-image">
+            <h2 class="item-title">Morango</h2>
+            <p class="item-price">R$10,00</p>
+            <div class="button-container">
+                <button class="button" onclick="decreaseQuantity('morango')">-</button>
+                <span class="quantity" id="quantity-morango">0</span>
+                <button class="button" onclick="increaseQuantity('morango')">+</button>
+            </div>
+        </div>
+        <div class="item-component" id="manga">
+            <img src="https://diariodonordeste.verdesmares.com.br/image/contentid/policy:7.4556103:1631388125/Manga-3.jpg?f=default&R$pR$f=8a3b297"
+                class="item-image">
+            <h2 class="item-title">Manga</h2>
+            <p class="item-price">R$7,59</p>
+            <div class="button-container">
+                <button class="button" onclick="decreaseQuantity('manga')">-</button>
+                <span class="quantity" id="quantity-manga">0</span>
+                <button class="button" onclick="increaseQuantity('manga')">+</button>
+            </div>
+        </div>
+        <div class="item-component" id="banana">
+            <img src="/img/banana.jpg" class="item-image">
+            <h2 class="item-title">Banana</h2>
+            <p class="item-price">R$5,99</p>
+            <div class="button-container">
+                <button class="button" onclick="decreaseQuantity('jaca')">-</button>
+                <span class="quantity" id="quantity-jaca">0</span>
+                <button class="button" onclick="increaseQuantity('jaca')">+</button>
+            </div>
+        </div>
+        <div class="item-component" id="Mirtilo">
+            <img src="/img/mirtilo.png" class="item-image"
+            <h2 class="item-title">Mirtilo</h2>
+            <p class="item-price">R$14,49</p>
+            <div class="button-container">
+                <button class="button" onclick="decreaseQuantity('goiaba')">-</button>
+                <span class="quantity" id="quantity-goiaba">0</span>
+                <button class="button" onclick="increaseQuantity('goiaba')">+</button>
+            </div>
+        </div>
+        <div class="item-component" id="melancia">
+            <img src="https://s1.static.brasilescola.uol.com.br/be/2023/08/fatias-de-melancia-proximas-a-uma-melancia-inteira.jpg"
+                class="item-image">
+            <h2 class="item-title">Melancia</h2>
+            <p class="item-price">R$14,99</p>
+            <div class="button-container">
+                <button class="button" onclick="decreaseQuantity('melancia')">-</button>
+                <span class="quantity" id="quantity-melancia">0</span>
+                <button class="button" onclick="increaseQuantity('melancia')">+</button>
+            </div>
+        </div>
+        <div class="item-component" id="pitaya">
+            <img src="https://boali.com.br/wp-content/uploads/2021/01/Pitaya.jpg" class="item-image">
+            <h2 class="item-title">Pitaya</h2>
+            <p class="item-price">R$18,00</p>
+            <div class="button-container">
+                <button class="button" onclick="decreaseQuantity('pitaya')">-</button>
+                <span class="quantity" id="quantity-pitaya">0</span>
+                <button class="button" onclick="increaseQuantity('pitaya')">+</button>
+            </div>
+        </div>
+    </section>
+    <h2 class="Verduras">Verduras</h2>
+    <section id="verdura" class="item-container">
+        <div class="item-component" id="couve-flor">
+            <img src="https://www.infoescola.com/wp-content/uploads/2010/08/couve-flor_227987356.jpg"
+                class="item-image">
+            <h2 class="item-title">Couve-flor</h2>
+            <p class="item-price">R$10,00</p>
+            <div class="button-container">
+                <button class="button" onclick="decreaseQuantity('couve-flor')">-</button>
+                <span class="quantity" id="quantity-couve-flor">0</span>
+                <button class="button" onclick="increaseQuantity('couve-flor')">+</button>
+            </div>
+        </div>
+        <div class="item-component" id="brocolis">
+            <img src="https://s3.sa-east-1.amazonaws.com/static.activodeporte.com/brasil/uploads/2022/11/16162704/ativo_brocolis-690x515.jpg"
+                class="item-image">
+            <h2 class="item-title">Brócolis</h2>
+            <p class="item-price">R$6,39</p>
+            <div class="button-container">
+                <button class="button" onclick="decreaseQuantity('brocolis')">-</button>
+                <span class="quantity" id="quantity-brocolis">0</span>
+                <button class="button" onclick="increaseQuantity('brocolis')">+</button>
+            </div>
+        </div>
+        <div class="item-component" id="alho-poro">
+            <img src="https://www.dicasdemulher.com.br/wp-content/uploads/2018/05/alho-poro-3-1.jpg" class="item-image">
+            <h2 class="item-title">Alho-Poró</h2>
+            <p class="item-price">R$8,99</p>
+            <div class="button-container">
+                <button class="button" onclick="decreaseQuantity('alho-poro')">-</button>
+                <span class="quantity" id="quantity-alho-poro">0</span>
+                <button class="button" onclick="increaseQuantity('alho-poro')">+</button>
+            </div>
+        </div>
+        <div class="item-component" id="alho">
+            <img src="https://doutorjairo.com.br/media/_versions/istock-1_dentes_de_alho_widelg.jpg" class="item-image">
+            <h2 class="item-title">Alho</h2>
+            <p class="item-price">R$2,70</p>
+            <div class="button-container">
+                <button class="button" onclick="decreaseQuantity('alho')">-</button>
+                <span class="quantity" id="quantity-alho">0</span>
+                <button class="button" onclick="increaseQuantity('alho')">+</button>
+            </div>
+        </div>
+        <div class="item-component" id="cebola">
+            <img src="https://conteudo.imguol.com.br/c/entretenimento/61/2017/10/25/cebola-1508951722238_v2_1920x1275.jpg"
+                class="item-image">
+            <h2 class="item-title">Cebola</h2>
+            <p class="item-price">R$1,95</p>
+            <div class="button-container">
+                <button class="button" onclick="decreaseQuantity('cebola')">-</button>
+                <span class="quantity" id="quantity-cebola">0</span>
+                <button class="button" onclick="increaseQuantity('cebola')">+</button>
+            </div>
+        </div>
+        <div class="item-component" id="cheiroverde">
+            <img src="https://tribunadejundiai.com.br/wp-content/uploads/2022/07/cheiro-verde-salsinha-cebolinha-compressed-1200x900.jpg"
+                class="item-image">
+            <h2 class="item-title">Cheiro Verde</h2>
+            <p class="item-price">R$2,50</p>
+            <div class="button-container">
+                <button class="button" onclick="decreaseQuantity('cheiroverde')">-</button>
+                <span class="quantity" id="quantity-cheiroverde">0</span>
+                <button class="button" onclick="increaseQuantity('cheiroverde')">+</button>
+            </div>
+        </div>
+    </section>
+    
+</body>
+
+</html>
